@@ -66,9 +66,9 @@
 							{/if}
 							{#if game.rated}
 								Rated{#if game.rating_diffs}
-									<span data-testid="your-diff"
-										>{formatDiff(game.rating_diffs[game.your_color])}</span
-									>{/if} ·
+									<span data-testid="your-diff">
+										{formatDiff(game.rating_diffs[game.your_color])}
+									</span>{/if} ·
 							{/if}
 							{game.moves}
 							{game.moves === 1 ? 'ply' : 'plies'} · {relativeTime(game.updated_at)}
@@ -79,8 +79,10 @@
 							class="review"
 							href={withQuery(resolve('/games/[id]/review', { id: game.id }), {
 								side: game.your_color
-							})}>Review</a
+							})}
 						>
+							Review
+						</a>
 					{/if}
 				</li>
 			{/each}

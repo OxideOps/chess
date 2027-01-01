@@ -75,9 +75,9 @@
 					data-testid="daily-link"
 					onfocus={(e) => e.currentTarget.select()}
 				/>
-				<button type="button" class="btn" onclick={copyLink}
-					>{copied ? 'Copied' : 'Copy link'}</button
-				>
+				<button type="button" class="btn" onclick={copyLink}>
+					{copied ? 'Copied' : 'Copy link'}
+				</button>
 			</div>
 		{/if}
 		{#if pastDay}
@@ -85,9 +85,9 @@
 		{/if}
 	{/snippet}
 	{#snippet after()}
-		<button type="button" class="btn primary" onclick={() => goto(resolve('/puzzles'))}
-			>More puzzles</button
-		>
+		<button type="button" class="btn primary" onclick={() => goto(resolve('/puzzles'))}>
+			More puzzles
+		</button>
 	{/snippet}
 </PuzzleView>
 

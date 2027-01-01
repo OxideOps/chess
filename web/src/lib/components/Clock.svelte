@@ -61,9 +61,9 @@
 				<span class="rating" data-testid="rating">{shownRating}</span>
 			{/if}
 			{#if diff !== null}
-				<span class="diff" class:up={diff > 0} class:down={diff < 0} data-testid="rating-diff"
-					>{formatDiff(diff)}</span
-				>
+				<span class="diff" class:up={diff > 0} class:down={diff < 0} data-testid="rating-diff">
+					{formatDiff(diff)}
+				</span>
 			{/if}
 		</span>
 		<span class="side">{sideName(side)}</span>

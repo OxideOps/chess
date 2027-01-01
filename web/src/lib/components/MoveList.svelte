@@ -72,12 +72,14 @@
 									class="var-move"
 									class:current={token.current}
 									class:line={token.line}
-									onclick={() => game.goToNode(token.id)}>{token.san}</button
+									onclick={() => game.goToNode(token.id)}
 								>
+									{token.san}
+								</button>
 							{:else}
-								<span class="paren" class:open={token.kind === 'variation_start'}
-									>{token.kind === 'variation_start' ? '(' : ')'}</span
-								>
+								<span class="paren" class:open={token.kind === 'variation_start'}>
+									{token.kind === 'variation_start' ? '(' : ')'}
+								</span>
 							{/if}
 						{/each}
 					</p>

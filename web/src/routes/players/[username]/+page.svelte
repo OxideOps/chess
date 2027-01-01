@@ -47,12 +47,12 @@
 		<h1>{profile.username}</h1>
 		{#if profile.puzzles}
 			<p class="puzzles" data-testid="profile-puzzles">
-				Puzzles: <strong
-					>{formatRating({
+				Puzzles: <strong>
+					{formatRating({
 						value: profile.puzzles.rating,
 						provisional: profile.puzzles.provisional
-					})}</strong
-				>
+					})}
+				</strong>
 				after {profile.puzzles.attempts}
 				{profile.puzzles.attempts === 1 ? 'puzzle' : 'puzzles'}
 			</p>

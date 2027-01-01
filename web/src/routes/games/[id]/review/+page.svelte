@@ -108,9 +108,9 @@
 			{#if analysis.status === 'running' || analysis.status === 'idle'}
 				<div class="progress panel" data-testid="review-progress">
 					<p role="status">
-						Stockfish is going through the game: <span class="notation"
-							>{analysis.done} of {analysis.total}</span
-						> positions.
+						Stockfish is going through the game: <span class="notation">
+							{analysis.done} of {analysis.total}
+						</span> positions.
 					</p>
 					<progress max={analysis.total} value={analysis.done}></progress>
 					<button type="button" class="btn" onclick={() => analysis?.stop()}>Stop</button>
@@ -121,29 +121,36 @@
 						Stopped after <span class="notation">{analysis.done} of {analysis.total}</span> positions.
 						What's done is kept.
 					</p>
-					<button type="button" class="btn primary" onclick={() => analysis?.start()}
-						>Carry on</button
-					>
+					<button type="button" class="btn primary" onclick={() => analysis?.start()}>
+						Carry on
+					</button>
 				</div>
 			{:else if analysis.status === 'failed'}
 				<div class="progress panel">
 					<p class="error" role="alert">{analysis.error}</p>
-					<button type="button" class="btn primary" onclick={() => analysis?.start()}
-						>Try again</button
-					>
+					<button type="button" class="btn primary" onclick={() => analysis?.start()}>
+						Try again
+					</button>
 				</div>
 			{:else if review}
 				{#if yours}
 					<div class="sides" role="group" aria-label="Whose moves">
-						<button type="button" class="btn" aria-pressed={mineOnly} onclick={() => showSide(true)}
-							>Your moves</button
+						<button
+							type="button"
+							class="btn"
+							aria-pressed={mineOnly}
+							onclick={() => showSide(true)}
 						>
+							Your moves
+						</button>
 						<button
 							type="button"
 							class="btn"
 							aria-pressed={!mineOnly}
-							onclick={() => showSide(false)}>Both sides</button
+							onclick={() => showSide(false)}
 						>
+							Both sides
+						</button>
 					</div>
 				{/if}
 				{#if review.swings.length === 0}
@@ -162,9 +169,9 @@
 									onclick={() => (selected = i)}
 								>
 									<span class="played notation">{s.played}</span>
-									<span class="evals notation"
-										>{formatScore(s.before)} → {formatScore(s.after)}</span
-									>
+									<span class="evals notation">
+										{formatScore(s.before)} → {formatScore(s.after)}
+									</span>
 									<span class="chances">
 										{sideName(s.mover)}'s winning chances {percent(s.beforeChance)} → {percent(
 											s.afterChance
@@ -172,9 +179,9 @@
 									</span>
 								</button>
 								<p class="better">
-									Stockfish preferred <span class="notation" data-testid="better-line"
-										>{s.best}</span
-									>
+									Stockfish preferred <span class="notation" data-testid="better-line">
+										{s.best}
+									</span>
 								</p>
 								<a
 									class="open"
@@ -182,8 +189,10 @@
 										pgn: review.pgn,
 										ply: String(s.ply - 1),
 										orientation
-									})}>Open on the analysis board</a
+									})}
 								>
+									Open on the analysis board
+								</a>
 							</li>
 						{/each}
 					</ol>

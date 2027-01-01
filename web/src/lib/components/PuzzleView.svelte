@@ -85,8 +85,10 @@
 						class="diff"
 						class:up={puzzles.result.diff > 0}
 						class:down={puzzles.result.diff < 0}
-						data-testid="puzzle-diff">{formatDiff(puzzles.result.diff)}</span
+						data-testid="puzzle-diff"
 					>
+						{formatDiff(puzzles.result.diff)}
+					</span>
 				{/if}
 			</p>
 		{/if}
@@ -108,18 +110,18 @@
 		{/if}
 		<div class="actions">
 			{#if puzzles.phase === 'failed'}
-				<button type="button" class="btn" onclick={() => puzzles.showSolution()}
-					>Show solution</button
-				>
+				<button type="button" class="btn" onclick={() => puzzles.showSolution()}>
+					Show solution
+				</button>
 			{/if}
 			{#if done || puzzles.phase === 'error'}
 				{@render after()}
 			{/if}
 		</div>
 		<p class="credit">
-			Puzzles from the <a href="https://database.lichess.org/#puzzles" rel="external"
-				>Lichess puzzle database</a
-			> (CC0).
+			Puzzles from the <a href="https://database.lichess.org/#puzzles" rel="external">
+				Lichess puzzle database
+			</a> (CC0).
 		</p>
 	</aside>
 </div>
