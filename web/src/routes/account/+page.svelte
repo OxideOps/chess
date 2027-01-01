@@ -170,9 +170,9 @@
 <div class="page-header">
 	<h1>{account?.username ?? 'Your account'}</h1>
 	<p>
-		How you sign in, and how you get back in. Your games are under <a href={resolve('/games')}
-			>My games</a
-		>.
+		How you sign in, and how you get back in. Your games are under <a href={resolve('/games')}>
+			My games
+		</a>.
 	</p>
 </div>
 
@@ -209,9 +209,9 @@
 				{/each}
 				<li>
 					<span>Password</span>
-					<span class="muted" data-testid="password-state"
-						>{account.has_password ? 'Set' : 'Not set'}</span
-					>
+					<span class="muted" data-testid="password-state">
+						{account.has_password ? 'Set' : 'Not set'}
+					</span>
 				</li>
 			</ul>
 			{#if error}
@@ -237,9 +237,9 @@
 				<ul>
 					<li>
 						<span>{account.email ?? account.pending_email ?? 'No address'}</span>
-						<span class={account.email ? 'saved' : 'muted'} data-testid="email-state"
-							>{emailState(account)}</span
-						>
+						<span class={account.email ? 'saved' : 'muted'} data-testid="email-state">
+							{emailState(account)}
+						</span>
 					</li>
 					{#if account.email && account.pending_email}
 						<li>

@@ -12,15 +12,15 @@
 
 <!-- Stepping through the game is one control, so the four buttons are one bar. -->
 <div class="history" role="group" aria-label="Move through the game">
-	<button type="button" title="First move" disabled={atStart} onclick={() => game.goToStart()}
-		>⏮</button
-	>
-	<button type="button" title="Previous move" disabled={atStart} onclick={() => game.goBack()}
-		>◀</button
-	>
-	<button type="button" title="Next move" disabled={atEnd} onclick={() => game.goForward()}
-		>▶</button
-	>
+	<button type="button" title="First move" disabled={atStart} onclick={() => game.goToStart()}>
+		⏮
+	</button>
+	<button type="button" title="Previous move" disabled={atStart} onclick={() => game.goBack()}>
+		◀
+	</button>
+	<button type="button" title="Next move" disabled={atEnd} onclick={() => game.goForward()}>
+		▶
+	</button>
 	<button type="button" title="Last move" disabled={atEnd} onclick={() => game.goToEnd()}>⏭</button>
 </div>
 <div class="actions">

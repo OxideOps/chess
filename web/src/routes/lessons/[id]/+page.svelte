@@ -143,12 +143,14 @@
 					onclick={() => {
 						preview = null;
 						void session.restart();
-					}}>Restart</button
+					}}
 				>
+					Restart
+				</button>
 				{#if session.status.state === 'won' && next}
-					<a class="primary" href={resolve('/lessons/[id]', { id: next.id })} data-sveltekit-reload
-						>Next: {next.title}</a
-					>
+					<a class="primary" href={resolve('/lessons/[id]', { id: next.id })} data-sveltekit-reload>
+						Next: {next.title}
+					</a>
 				{/if}
 			</div>
 			<a class="back" href={resolve('/lessons')}>All lessons</a>

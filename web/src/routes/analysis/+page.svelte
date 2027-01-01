@@ -84,15 +84,19 @@
 				class="btn"
 				disabled={game.view.mainLine}
 				onclick={() => game.promoteVariation()}
-				title="Make this variation the main line (one level at a time)">Promote variation</button
+				title="Make this variation the main line (one level at a time)"
 			>
+				Promote variation
+			</button>
 			<button
 				type="button"
 				class="btn"
 				disabled={game.view.node === 0}
 				onclick={() => game.deleteFromHere()}
-				title="Delete this move and everything after it">Delete from here</button
+				title="Delete this move and everything after it"
 			>
+				Delete from here
+			</button>
 		</div>
 		<p class="keys">
 			Moves played from earlier positions become variations. Keys: ←/→ step, ↑/↓ start and end,

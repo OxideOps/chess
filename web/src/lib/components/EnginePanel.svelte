@@ -68,9 +68,9 @@
 		</label>
 		<span class="summary">{summary}</span>
 		{#if analyser.threads > 1}
-			<span class="threads" title="Multi-threaded build: the page is cross-origin isolated"
-				>{analyser.threads} threads</span
-			>
+			<span class="threads" title="Multi-threaded build: the page is cross-origin isolated">
+				{analyser.threads} threads
+			</span>
 		{/if}
 	</header>
 	{#if enabled && analyser.status !== 'failed'}

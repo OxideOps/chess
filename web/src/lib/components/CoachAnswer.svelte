@@ -41,8 +41,10 @@
 					} else {
 						onpreview?.(arrow(part.path));
 					}
-				}}>{part.text}</button
-			>{/if}{/each}
+				}}
+			>
+				{part.text}
+			</button>{/if}{/each}
 </p>
 
 <style>

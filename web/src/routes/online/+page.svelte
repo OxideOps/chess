@@ -143,9 +143,9 @@
 						<span class="who">{seek.username ?? 'Guest'}</span>
 						<span class="rating notation">{formatRating(seek.rating) ?? '—'}</span>
 						<span class="time notation">{timeControlOf(seek)}</span>
-						<span class="kind"
-							>{seek.rated ? 'Rated' : 'Casual'} · {CATEGORY_NAMES[seek.category]}</span
-						>
+						<span class="kind">
+							{seek.rated ? 'Rated' : 'Casual'} · {CATEGORY_NAMES[seek.category]}
+						</span>
 						<span class="go">Play</span>
 					</button>
 				</li>
@@ -199,9 +199,9 @@
 	{/if}
 	{#if !session.registered}
 		<p class="hint">
-			Rated games need an account: <a href={withNext(resolve('/login'), resolve('/online'))}
-				>log in</a
-			>
+			Rated games need an account: <a href={withNext(resolve('/login'), resolve('/online'))}>
+				log in
+			</a>
 			or <a href={withNext(resolve('/signup'), resolve('/online'))}>sign up</a>.
 		</p>
 	{/if}
@@ -210,8 +210,10 @@
 			type="button"
 			class="link"
 			onclick={createPrivate}
-			disabled={busy}>{busy ? 'Creating…' : 'Create a private game'}</button
-		> and send them the link.
+			disabled={busy}
+		>
+			{busy ? 'Creating…' : 'Create a private game'}
+		</button> and send them the link.
 	</p>
 	{#if lobby.rejection}
 		<p class="error" role="alert">{lobby.rejection}</p>

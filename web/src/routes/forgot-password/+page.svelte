@@ -38,9 +38,9 @@
 
 {#if mail === false}
 	<p class="muted">
-		This server can't send email, so a password can't be reset here. <a href={resolve('/login')}
-			>Back to log in</a
-		>
+		This server can't send email, so a password can't be reset here. <a href={resolve('/login')}>
+			Back to log in
+		</a>
 	</p>
 {:else if sentTo}
 	<p class="sent" role="status">
@@ -48,8 +48,10 @@
 	</p>
 	<p class="muted">
 		Nothing arrived? An account with no verified address has no way to reset its password. <a
-			href={resolve('/login')}>Back to log in</a
+			href={resolve('/login')}
 		>
+			Back to log in
+		</a>
 	</p>
 {:else}
 	<form

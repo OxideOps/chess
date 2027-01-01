@@ -39,9 +39,9 @@
 
 {#if !token}
 	<p class="error" role="alert">
-		This page needs the link from the email. <a href={resolve('/forgot-password')}
-			>Ask for a new one</a
-		>
+		This page needs the link from the email. <a href={resolve('/forgot-password')}>
+			Ask for a new one
+		</a>
 	</p>
 {:else if done}
 	<p class="saved" role="status">Password changed. Every device was signed out.</p>
