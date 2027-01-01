@@ -235,16 +235,11 @@ pub(crate) fn new_id() -> String {
 }
 
 pub(crate) async fn hash_password(password: String) -> String {
-    use argon2::{
-        Argon2,
-        password_hash::{PasswordHasher, SaltString},
-    };
+    use argon2::{Argon2, password_hash::PasswordHasher};
     tokio::task::spawn_blocking(move || {
-        let mut salt = [0u8; 16];
-        getrandom::fill(&mut salt).expect("OS randomness");
-        let salt = SaltString::encode_b64(&salt).expect("16 bytes fit a salt");
+        // Salted with 16 random bytes from the OS.
         Argon2::default()
-            .hash_password(password.as_bytes(), &salt)
+            .hash_password(password.as_bytes())
             .expect("argon2 with default params")
             .to_string()
     })
@@ -255,7 +250,7 @@ pub(crate) async fn hash_password(password: String) -> String {
 pub(crate) async fn verify_password(password: String, hash: String) -> bool {
     use argon2::{
         Argon2,
-        password_hash::{PasswordHash, PasswordVerifier},
+        password_hash::{PasswordVerifier, phc::PasswordHash},
     };
     tokio::task::spawn_blocking(move || {
         PasswordHash::new(&hash)
@@ -766,6 +761,19 @@ async fn me(RequireUser(user): RequireUser) -> Json<User> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[tokio::test]
+    async fn passwords_verify_against_new_and_stored_hashes() {
+        let password = || "correct horse battery".to_string();
+        let fresh = hash_password(password()).await;
+        assert_ne!(fresh, hash_password(password()).await, "salted");
+        // Made by argon2 0.5: what accounts from before the upgrade have stored.
+        let stored = "$argon2id$v=19$m=19456,t=2,p=1$BwcHBwcHBwcHBwcHBwcHBw$WLRGUa13/B3MXznFse33FId4O++DaYL6ulYUMEhpRqE";
+        for hash in [fresh, stored.to_string()] {
+            assert!(verify_password(password(), hash.clone()).await);
+            assert!(!verify_password("wrong".into(), hash).await);
+        }
+    }
 
     #[test]
     fn username_and_password_rules() {
