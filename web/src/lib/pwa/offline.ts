@@ -8,6 +8,11 @@ export interface CacheRequest {
 	urls: string[];
 }
 
+/** Asks a waiting worker to take over now (see `updates.svelte.ts`). */
+export interface SkipWaiting {
+	type: 'skip-waiting';
+}
+
 export function keepOffline(urls: string[]): void {
 	if (typeof navigator === 'undefined' || !('serviceWorker' in navigator)) return;
 	const message: CacheRequest = { type: 'cache-engine', urls };

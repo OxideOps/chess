@@ -2,13 +2,13 @@
 	import { onDestroy } from 'svelte';
 	import { page } from '$app/state';
 	import { resolve } from '$app/paths';
-	import Board from '$lib/components/Board.svelte';
-	import Clock from '$lib/components/Clock.svelte';
-	import GameSidebar from '$lib/components/GameSidebar.svelte';
-	import { OnlineGame } from '$lib/online/client.svelte';
-	import { seatName } from '$lib/online/listing';
-	import { notifier } from '$lib/notify/notifier.svelte';
-	import type { Side } from '$lib/generated/Side';
+	import Board from '#lib/components/Board.svelte';
+	import Clock from '#lib/components/Clock.svelte';
+	import GameSidebar from '#lib/components/GameSidebar.svelte';
+	import { OnlineGame } from '#lib/online/client.svelte.ts';
+	import { seatName } from '#lib/online/listing.ts';
+	import { notifier } from '#lib/notify/notifier.svelte.ts';
+	import type { Side } from '#lib/generated/Side.ts';
 
 	// An online game: the board and clocks, with everything else in the sidebar.
 	const id = page.params.id!;

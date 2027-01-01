@@ -5,10 +5,10 @@ import { tick } from 'svelte';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { render } from 'vitest-browser-svelte';
 import EnginePanel from './EnginePanel.svelte';
-import { GameStore } from '$lib/chess/game.svelte';
-import { initChess } from '$lib/chess/wasm';
-import { Analyser } from '$lib/engine/analysis.svelte';
-import type { EngineEvent, EngineLike } from '$lib/engine/worker';
+import { GameStore } from '#lib/chess/game.svelte.ts';
+import { initChess } from '#lib/chess/wasm.ts';
+import { Analyser } from '#lib/engine/analysis.svelte.ts';
+import type { EngineEvent, EngineLike } from '#lib/engine/worker.ts';
 
 const START = 'rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1';
 const AFTER_E4 = 'rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1';

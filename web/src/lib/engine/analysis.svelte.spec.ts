@@ -1,5 +1,5 @@
 import { beforeAll, describe, expect, it } from 'vitest';
-import { initChess } from '$lib/chess/wasm';
+import { initChess } from '#lib/chess/wasm.ts';
 import { Analyser, MAX_DEPTH } from './analysis.svelte';
 import type { EngineEvent, EngineLike } from './worker';
 

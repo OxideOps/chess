@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { page } from '$app/state';
 	import { resolve } from '$app/paths';
-	import { resetPassword } from '$lib/auth/email';
-	import { session } from '$lib/auth/session.svelte';
+	import { resetPassword } from '#lib/auth/email.ts';
+	import { session } from '#lib/auth/session.svelte.ts';
 
 	// Where a reset link lands (`?token=`): choose the new password. The link
 	// works once; using it signs the account out everywhere, this browser too.

@@ -1,10 +1,10 @@
 <script lang="ts">
-	import type { GameStore, Promotion } from '$lib/chess/game.svelte';
-	import type { PlayResult } from '$lib/chess/wasm';
-	import { centre, isLight, squareAt, squaresInDrawOrder } from '$lib/chess/squares';
-	import type { PieceOnSquare } from '$lib/generated/PieceOnSquare';
-	import type { Side } from '$lib/generated/Side';
-	import { sounds } from '$lib/sound/sounds.svelte';
+	import type { GameStore, Promotion } from '#lib/chess/game.svelte.ts';
+	import type { PlayResult } from '#lib/chess/wasm.ts';
+	import { centre, isLight, squareAt, squaresInDrawOrder } from '#lib/chess/squares.ts';
+	import type { PieceOnSquare } from '#lib/generated/PieceOnSquare.ts';
+	import type { Side } from '#lib/generated/Side.ts';
+	import { sounds } from '#lib/sound/sounds.svelte.ts';
 	import { pieceImage, pieceName } from './pieces';
 	import PromotionPicker from './PromotionPicker.svelte';
 

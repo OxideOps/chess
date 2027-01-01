@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { layout, type Block } from './movelist';
-import type { TreeToken } from '$lib/generated/TreeToken';
+import type { TreeToken } from '#lib/generated/TreeToken.ts';
 
 let nextId = 1;
 const m = (san: string, number: string | null = null, depth = 0): TreeToken => ({

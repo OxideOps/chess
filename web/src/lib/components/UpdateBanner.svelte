@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { onDestroy, onMount } from 'svelte';
 	import { page } from '$app/state';
-	import { updates } from '$lib/pwa/updates.svelte';
+	import { updates } from '#lib/pwa/updates.svelte.ts';
 
 	// "A new version is available": shown when a deploy is downloaded and
 	// waiting. Never reloads by itself, and stays out of the way during an

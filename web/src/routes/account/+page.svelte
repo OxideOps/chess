@@ -1,21 +1,21 @@
 <script lang="ts">
 	import { page } from '$app/state';
 	import { resolve } from '$app/paths';
-	import { session } from '$lib/auth/session.svelte';
-	import { withNext } from '$lib/auth/next';
-	import { listProviders, startUrl } from '$lib/auth/providers';
+	import { session } from '#lib/auth/session.svelte.ts';
+	import { withNext } from '#lib/auth/next.ts';
+	import { listProviders, startUrl } from '#lib/auth/providers.ts';
 	import {
 		connectable,
 		disconnect,
 		identityText,
 		loadAccount,
 		setPassword
-	} from '$lib/auth/account';
-	import { changeEmail, emailState, mailEnabled, removeEmail } from '$lib/auth/email';
-	import { AuthError } from '$lib/auth/refusal';
-	import type { Account } from '$lib/generated/Account';
-	import type { LinkedIdentity } from '$lib/generated/LinkedIdentity';
-	import type { ProviderInfo } from '$lib/generated/ProviderInfo';
+	} from '#lib/auth/account.ts';
+	import { changeEmail, emailState, mailEnabled, removeEmail } from '#lib/auth/email.ts';
+	import { AuthError } from '#lib/auth/refusal.ts';
+	import type { Account } from '#lib/generated/Account.ts';
+	import type { LinkedIdentity } from '#lib/generated/LinkedIdentity.ts';
+	import type { ProviderInfo } from '#lib/generated/ProviderInfo.ts';
 
 	// How this account signs in: connected providers, the password, and the
 	// providers it could still connect. Connecting leaves for the provider and

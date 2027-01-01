@@ -1,6 +1,6 @@
-import { GameStore } from '$lib/chess/game.svelte';
-import { Opponent, type OpponentLike } from '$lib/engine/opponent.svelte';
-import type { PositionEval } from '$lib/generated/PositionEval';
+import { GameStore } from '#lib/chess/game.svelte.ts';
+import { Opponent, type OpponentLike } from '#lib/engine/opponent.svelte.ts';
+import type { PositionEval } from '#lib/generated/PositionEval.ts';
 
 /**
  * How deep the engine looks at each position of a game under review. Shallow

@@ -1,7 +1,7 @@
-import type { LobbyClientMessage } from '$lib/generated/LobbyClientMessage';
-import type { LobbyServerMessage } from '$lib/generated/LobbyServerMessage';
-import type { SeekInfo } from '$lib/generated/SeekInfo';
-import type { Side } from '$lib/generated/Side';
+import type { LobbyClientMessage } from '#lib/generated/LobbyClientMessage.ts';
+import type { LobbyServerMessage } from '#lib/generated/LobbyServerMessage.ts';
+import type { SeekInfo } from '#lib/generated/SeekInfo.ts';
+import type { Side } from '#lib/generated/Side.ts';
 import type { SocketLike } from './client.svelte';
 
 export interface LobbyOptions {

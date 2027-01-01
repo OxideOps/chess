@@ -19,7 +19,7 @@
  * different and much larger feature (Web Push, VAPID keys, subscriptions on
  * the server).
  */
-import { sounds } from '$lib/sound/sounds.svelte';
+import { sounds } from '#lib/sound/sounds.svelte.ts';
 import { TAG, shouldShow, wording, type Alert } from './alerts';
 
 /** Remembers that we have used our one chance to ask. */

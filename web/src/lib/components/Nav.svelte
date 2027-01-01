@@ -2,10 +2,10 @@
 	import { page } from '$app/state';
 	import { goto } from '$app/navigation';
 	import { resolve } from '$app/paths';
-	import { session } from '$lib/auth/session.svelte';
-	import { safeNext, withNext } from '$lib/auth/next';
-	import Logo from '$lib/components/Logo.svelte';
-	import { sounds } from '$lib/sound/sounds.svelte';
+	import { session } from '#lib/auth/session.svelte.ts';
+	import { safeNext, withNext } from '#lib/auth/next.ts';
+	import Logo from '#lib/components/Logo.svelte';
+	import { sounds } from '#lib/sound/sounds.svelte.ts';
 
 	const links = [
 		{ href: resolve('/'), label: 'Play' },

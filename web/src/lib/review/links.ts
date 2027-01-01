@@ -1,6 +1,6 @@
 // Links in and out of a game review. Pure, so they get unit tests.
 import type { ResolvedPathname } from '$app/types';
-import type { Side } from '$lib/generated/Side';
+import type { Side } from '#lib/generated/Side.ts';
 
 /** `path` with `params` as its query string. */
 export function withQuery(

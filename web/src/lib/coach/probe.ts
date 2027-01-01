@@ -1,8 +1,8 @@
 // Stockfish's look at a move a follow-up question asks about, for the coach
 // (`FollowUpReply` kind `probe`). Its own engine, started on first use, so it
 // doesn't disturb the analysis or a drill's opponent.
-import type { CoachLine } from '$lib/generated/CoachLine';
-import { Opponent, type OpponentLike } from '$lib/engine/opponent.svelte';
+import type { CoachLine } from '#lib/generated/CoachLine.ts';
+import { Opponent, type OpponentLike } from '#lib/engine/opponent.svelte.ts';
 
 /** Long enough for a line worth explaining; the question waits for it. */
 export const PROBE_TIME_MS = 1500;

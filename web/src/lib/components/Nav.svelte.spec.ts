@@ -2,7 +2,7 @@ import { page } from 'vitest/browser';
 import { afterEach, describe, expect, it } from 'vitest';
 import { render } from 'vitest-browser-svelte';
 import Nav from './Nav.svelte';
-import { session } from '$lib/auth/session.svelte';
+import { session } from '#lib/auth/session.svelte.ts';
 
 describe('Nav.svelte', () => {
 	afterEach(() => {

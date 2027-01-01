@@ -1,6 +1,6 @@
 // How the account endpoints say no: a status and `{ "error": "..." }`, plus
 // `sign_in_again` (a provider) when the fix is a fresh sign-in through it.
-import type { ProviderInfo } from '$lib/generated/ProviderInfo';
+import type { ProviderInfo } from '#lib/generated/ProviderInfo.ts';
 
 /** A refusal from the server, with its message (`{ "error": "..." }`). */
 export class AuthError extends Error {

@@ -1,8 +1,3 @@
-/// <reference types="@sveltejs/kit" />
-/// <reference no-default-lib="true"/>
-/// <reference lib="esnext" />
-/// <reference lib="webworker" />
-
 // Makes a second visit instant and the app usable offline (local play and
 // analysis; online play needs the server, of course).
 //
@@ -19,9 +14,9 @@
 //
 // Cached responses keep the headers they were served with, including the
 // cross-origin isolation headers, so the multi-threaded engine still runs.
-import { build, files, prerendered, version } from '$service-worker';
-import type { CacheRequest } from '$lib/pwa/offline';
-import type { SkipWaiting } from '$lib/pwa/updates.svelte';
+import { version } from '$app/env';
+import { assets, immutable, prerendered } from '$app/manifest';
+import type { CacheRequest, SkipWaiting } from '#lib/pwa/offline.ts';
 
 const sw = self as unknown as ServiceWorkerGlobalScope;
 
@@ -29,9 +24,13 @@ const APP_CACHE = `app-${version}`;
 const ENGINE_CACHE = 'engine';
 const isEngineFile = (path: string) => /^\/engine\/.+\.(js|wasm)$/.test(path);
 
-const SHELL = [...build, ...prerendered, ...files.filter((f) => !isEngineFile(f))];
+/** The manifest's paths are relative to the site's root; requests have the slash. */
+const urls = (entries: { path: string }[]) => entries.map(({ path }) => `/${path}`);
+const files = urls(assets);
+
+const SHELL = [...urls(immutable), ...urls(prerendered), ...files.filter((f) => !isEngineFile(f))];
 const SHELL_SET = new Set(SHELL);
-/** Written by adapter-static after the build, so not in `build` or `files`. */
+/** Written by adapter-static after the build, so not in the manifest. */
 const FALLBACK = '/404.html';
 const ENGINE_FILES = new Set(files.filter(isEngineFile));
 

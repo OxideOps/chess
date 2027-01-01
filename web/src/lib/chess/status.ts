@@ -1,6 +1,6 @@
-import type { GameEnd } from '$lib/generated/GameEnd';
-import type { GameView } from '$lib/generated/GameView';
-import type { Side } from '$lib/generated/Side';
+import type { GameEnd } from '#lib/generated/GameEnd.ts';
+import type { GameView } from '#lib/generated/GameView.ts';
+import type { Side } from '#lib/generated/Side.ts';
 
 export function sideName(side: Side): string {
 	return side === 'white' ? 'White' : 'Black';

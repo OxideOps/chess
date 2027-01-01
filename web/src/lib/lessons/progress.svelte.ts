@@ -9,10 +9,10 @@
 // up or signing in is merged into the account the first time they open the
 // lessons. The merge is a union on the server: neither side loses anything.
 import { SvelteSet } from 'svelte/reactivity';
-import { session as defaultSession } from '$lib/auth/session.svelte';
-import type { LessonProgress as Progress } from '$lib/generated/LessonProgress';
-import type { RecordLessons } from '$lib/generated/RecordLessons';
-import type { User } from '$lib/generated/User';
+import { session as defaultSession } from '#lib/auth/session.svelte.ts';
+import type { LessonProgress as Progress } from '#lib/generated/LessonProgress.ts';
+import type { RecordLessons } from '#lib/generated/RecordLessons.ts';
+import type { User } from '#lib/generated/User.ts';
 import { completed as local, forgetCompleted, markCompleted } from './progress';
 
 type FetchLike = (input: string, init?: RequestInit) => Promise<Response>;

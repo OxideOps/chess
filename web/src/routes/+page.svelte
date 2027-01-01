@@ -1,11 +1,11 @@
 <script lang="ts">
 	import { onDestroy } from 'svelte';
-	import Board from '$lib/components/Board.svelte';
-	import Controls from '$lib/components/Controls.svelte';
-	import MoveList from '$lib/components/MoveList.svelte';
-	import { GameStore } from '$lib/chess/game.svelte';
-	import { statusText } from '$lib/chess/status';
-	import type { Side } from '$lib/generated/Side';
+	import Board from '#lib/components/Board.svelte';
+	import Controls from '#lib/components/Controls.svelte';
+	import MoveList from '#lib/components/MoveList.svelte';
+	import { GameStore } from '#lib/chess/game.svelte.ts';
+	import { statusText } from '#lib/chess/status.ts';
+	import type { Side } from '#lib/generated/Side.ts';
 
 	// A local two-player game: both sides are moved from this screen.
 	const game = new GameStore();

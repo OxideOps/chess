@@ -4,11 +4,11 @@
 	import { resolve } from '$app/paths';
 	import { page } from '$app/state';
 	import type { ResolvedPathname } from '$app/types';
-	import PuzzleView from '$lib/components/PuzzleView.svelte';
-	import { session } from '$lib/auth/session.svelte';
-	import type { PuzzleTheme } from '$lib/generated/PuzzleTheme';
-	import { PuzzleSession } from '$lib/puzzles/session.svelte';
-	import { isThemeKey, themeName, themeOptions } from '$lib/puzzles/themes';
+	import PuzzleView from '#lib/components/PuzzleView.svelte';
+	import { session } from '#lib/auth/session.svelte.ts';
+	import type { PuzzleTheme } from '#lib/generated/PuzzleTheme.ts';
+	import { PuzzleSession } from '#lib/puzzles/session.svelte.ts';
+	import { isThemeKey, themeName, themeOptions } from '#lib/puzzles/themes.ts';
 
 	// Puzzles from the Lichess database, near your puzzle rating, of one theme
 	// if you pick one. The theme is in the URL (`?theme=fork`), so a drill
@@ -47,7 +47,7 @@
 		const href = (
 			puzzles.theme ? `${base}?theme=${encodeURIComponent(puzzles.theme)}` : base
 		) as ResolvedPathname;
-		await goto(href, { replaceState: true, keepFocus: true, noScroll: true });
+		await goto(href, { replace: true, reset: false });
 		await puzzles.next();
 	}
 

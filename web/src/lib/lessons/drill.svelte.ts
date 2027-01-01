@@ -1,9 +1,9 @@
-import { Game, assessDrill, isMistake, pvMovetext, type PlayResult } from '$lib/chess/wasm';
-import { GameStore, type Promotion } from '$lib/chess/game.svelte';
-import type { OpponentLike, Search } from '$lib/engine/opponent.svelte';
-import type { Drill } from '$lib/generated/Drill';
-import type { DrillStatus } from '$lib/generated/DrillStatus';
-import type { EngineScore } from '$lib/generated/EngineScore';
+import { Game, assessDrill, isMistake, pvMovetext, type PlayResult } from '#lib/chess/wasm.ts';
+import { GameStore, type Promotion } from '#lib/chess/game.svelte.ts';
+import type { OpponentLike, Search } from '#lib/engine/opponent.svelte.ts';
+import type { Drill } from '#lib/generated/Drill.ts';
+import type { DrillStatus } from '#lib/generated/DrillStatus.ts';
+import type { EngineScore } from '#lib/generated/EngineScore.ts';
 import { lessonProgress, type LessonProgress } from './progress.svelte';
 
 /** A student move that threw away the drill (or a lot of it). */

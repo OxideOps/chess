@@ -1,5 +1,5 @@
-import { parseEngineMessage } from '$lib/chess/wasm';
-import type { EngineScore } from '$lib/generated/EngineScore';
+import { parseEngineMessage } from '#lib/chess/wasm.ts';
+import type { EngineScore } from '#lib/generated/EngineScore.ts';
 import { Engine, type EngineEvent, type EngineLike } from './worker';
 
 /** How long the engine thinks per move when it plays against you. */

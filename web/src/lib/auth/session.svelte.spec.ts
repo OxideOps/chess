@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { AuthError, Session } from './session.svelte';
-import type { User } from '$lib/generated/User';
+import type { User } from '#lib/generated/User.ts';
 
 const alice: User = { id: 'u1', username: 'alice', is_guest: false };
 const guest: User = { id: 'g1', username: null, is_guest: true };

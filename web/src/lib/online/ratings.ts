@@ -1,6 +1,6 @@
 // How ratings read on screen.
-import type { Category } from '$lib/generated/Category';
-import type { PlayerRating } from '$lib/generated/PlayerRating';
+import type { Category } from '#lib/generated/Category.ts';
+import type { PlayerRating } from '#lib/generated/PlayerRating.ts';
 
 export const CATEGORY_NAMES: Record<Category, string> = {
 	bullet: 'Bullet',

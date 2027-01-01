@@ -2,8 +2,9 @@
 // Worker as a separate program; we talk UCI text to it over postMessage.
 // The loader finds its `.wasm` from the URL fragment; the multi-threaded
 // build spawns its own thread workers from the same script.
-import { base } from '$app/paths';
-import { keepOffline } from '$lib/pwa/offline';
+import { asset } from '$app/paths';
+import type { AssetPath } from '$app/types';
+import { keepOffline } from '#lib/pwa/offline.ts';
 import {
 	currentEnvironment,
 	pickBuild,
@@ -77,8 +78,8 @@ export class Engine implements EngineLike {
 	}
 
 	#start(): void {
-		const js = `${base}/engine/${this.#build.stem}.js`;
-		const wasm = `${base}/engine/${this.#build.stem}.wasm`;
+		const js = asset(`engine/${this.#build.stem}.js` as AssetPath);
+		const wasm = asset(`engine/${this.#build.stem}.wasm` as AssetPath);
 		const worker = this.#spawn(`${js}#${wasm}`);
 		this.#worker = worker;
 		this.#heard = false;

@@ -1,10 +1,10 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import { resolve } from '$app/paths';
-	import { session } from '$lib/auth/session.svelte';
-	import { withNext } from '$lib/auth/next';
-	import { drills } from '$lib/chess/wasm';
-	import { lessonProgress } from '$lib/lessons/progress.svelte';
+	import { session } from '#lib/auth/session.svelte.ts';
+	import { withNext } from '#lib/auth/next.ts';
+	import { drills } from '#lib/chess/wasm.ts';
+	import { lessonProgress } from '#lib/lessons/progress.svelte.ts';
 
 	// Short drills against Stockfish, easiest first.
 	const all = drills();

@@ -3,7 +3,7 @@
 // branch from, written inline with their own nested brackets (the way
 // Lichess shows them). Pure presentation; the tree itself comes from
 // chess-core as PGN-shaped tokens.
-import type { TreeToken } from '$lib/generated/TreeToken';
+import type { TreeToken } from '#lib/generated/TreeToken.ts';
 
 export type TreeMove = Extract<TreeToken, { kind: 'move' }>;
 

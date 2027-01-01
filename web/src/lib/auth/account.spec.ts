@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { connectable, disconnect, identityText, loadAccount, setPassword } from './account';
-import type { Account } from '$lib/generated/Account';
+import type { Account } from '#lib/generated/Account.ts';
 
 const lichess = {
 	provider: 'lichess',

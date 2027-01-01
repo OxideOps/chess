@@ -1,8 +1,8 @@
 import { beforeAll, describe, expect, it } from 'vitest';
 import { initChess, parseEngineMessage, pvMovetext, scoreForWhite, barFraction } from './wasm';
 import { GameStore } from './game.svelte';
-import type { EngineMessage } from '$lib/generated/EngineMessage';
-import type { EngineScore } from '$lib/generated/EngineScore';
+import type { EngineMessage } from '#lib/generated/EngineMessage.ts';
+import type { EngineScore } from '#lib/generated/EngineScore.ts';
 
 const START = 'rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1';
 

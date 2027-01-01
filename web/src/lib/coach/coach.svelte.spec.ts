@@ -1,6 +1,6 @@
 import { describe, expect, it, vi } from 'vitest';
 import { Coach, mistakeKey, type FollowUpStatus } from './coach.svelte';
-import type { EngineLine } from '$lib/generated/EngineLine';
+import type { EngineLine } from '#lib/generated/EngineLine.ts';
 
 const FEN = 'rnbqkbnr/pppppppp/8/8/4P3/8/PPPP1PPP/RNBQKBNR b KQkq - 0 1';
 const LINES: EngineLine[] = [

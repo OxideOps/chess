@@ -1,13 +1,13 @@
 <script lang="ts">
 	import { page } from '$app/state';
 	import { resolve } from '$app/paths';
-	import MoveList from '$lib/components/MoveList.svelte';
-	import { session } from '$lib/auth/session.svelte';
-	import { awayText, gameEndText, sideName, statusText } from '$lib/chess/status';
-	import type { OnlineGame } from '$lib/online/client.svelte';
-	import { inviteLink } from '$lib/online/invites';
-	import { gameKind } from '$lib/online/ratings';
-	import { withNext } from '$lib/auth/next';
+	import MoveList from '#lib/components/MoveList.svelte';
+	import { session } from '#lib/auth/session.svelte.ts';
+	import { awayText, gameEndText, sideName, statusText } from '#lib/chess/status.ts';
+	import type { OnlineGame } from '#lib/online/client.svelte.ts';
+	import { inviteLink } from '#lib/online/invites.ts';
+	import { gameKind } from '#lib/online/ratings.ts';
+	import { withNext } from '#lib/auth/next.ts';
 
 	// Everything beside the board in an online game: status, the invite while
 	// the Black seat is open, joining, draw offers, the move list and controls.

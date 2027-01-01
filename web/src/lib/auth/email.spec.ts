@@ -8,7 +8,7 @@ import {
 	resetPassword,
 	verifyEmail
 } from './email';
-import type { Account } from '$lib/generated/Account';
+import type { Account } from '#lib/generated/Account.ts';
 
 const account: Account = {
 	username: 'kay',

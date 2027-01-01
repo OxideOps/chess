@@ -2,11 +2,11 @@
 	import { goto } from '$app/navigation';
 	import { page } from '$app/state';
 	import { resolve } from '$app/paths';
-	import { session } from '$lib/auth/session.svelte';
-	import { safeNext, withNext } from '$lib/auth/next';
-	import { listProviders, startUrl } from '$lib/auth/providers';
-	import { mailEnabled } from '$lib/auth/email';
-	import type { ProviderInfo } from '$lib/generated/ProviderInfo';
+	import { session } from '#lib/auth/session.svelte.ts';
+	import { safeNext, withNext } from '#lib/auth/next.ts';
+	import { listProviders, startUrl } from '#lib/auth/providers.ts';
+	import { mailEnabled } from '#lib/auth/email.ts';
+	import type { ProviderInfo } from '#lib/generated/ProviderInfo.ts';
 
 	// Sign-up and log-in are the same form with a different verb. On success
 	// the visitor goes back to `?next=` (the game they were about to join) or home.

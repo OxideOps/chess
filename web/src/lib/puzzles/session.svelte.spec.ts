@@ -1,7 +1,7 @@
 import { beforeAll, describe, expect, it } from 'vitest';
-import { initChess } from '$lib/chess/wasm';
+import { initChess } from '#lib/chess/wasm.ts';
 import { PuzzleSession } from './session.svelte';
-import type { PuzzleData } from '$lib/generated/PuzzleData';
+import type { PuzzleData } from '#lib/generated/PuzzleData.ts';
 
 // Lichess puzzle 00008 (CC0): after ...Bxg3, White plays Rxe7, Nc1, Qxc1.
 const PUZZLE: PuzzleData = {

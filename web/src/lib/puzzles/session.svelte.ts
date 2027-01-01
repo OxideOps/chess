@@ -1,10 +1,10 @@
-import { Game, judgePuzzle, type PlayResult } from '$lib/chess/wasm';
-import { GameStore, type Promotion } from '$lib/chess/game.svelte';
-import type { AttemptResult } from '$lib/generated/AttemptResult';
-import type { DailyPuzzle } from '$lib/generated/DailyPuzzle';
-import type { PuzzleData } from '$lib/generated/PuzzleData';
-import type { PuzzleStreak } from '$lib/generated/PuzzleStreak';
-import type { Side } from '$lib/generated/Side';
+import { Game, judgePuzzle, type PlayResult } from '#lib/chess/wasm.ts';
+import { GameStore, type Promotion } from '#lib/chess/game.svelte.ts';
+import type { AttemptResult } from '#lib/generated/AttemptResult.ts';
+import type { DailyPuzzle } from '#lib/generated/DailyPuzzle.ts';
+import type { PuzzleData } from '#lib/generated/PuzzleData.ts';
+import type { PuzzleStreak } from '#lib/generated/PuzzleStreak.ts';
+import type { Side } from '#lib/generated/Side.ts';
 
 export type PuzzlePhase =
 	| 'loading'

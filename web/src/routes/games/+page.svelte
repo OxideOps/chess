@@ -1,11 +1,11 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
-	import { session } from '$lib/auth/session.svelte';
-	import { gameEndText } from '$lib/chess/status';
-	import { OUTCOME_TEXT, matchup, outcome, relativeTime, reviewable } from '$lib/online/listing';
-	import { formatDiff } from '$lib/online/ratings';
-	import { withQuery } from '$lib/review/links';
-	import type { GameListing } from '$lib/generated/GameListing';
+	import { session } from '#lib/auth/session.svelte.ts';
+	import { gameEndText } from '#lib/chess/status.ts';
+	import { OUTCOME_TEXT, matchup, outcome, relativeTime, reviewable } from '#lib/online/listing.ts';
+	import { formatDiff } from '#lib/online/ratings.ts';
+	import { withQuery } from '#lib/review/links.ts';
+	import type { GameListing } from '#lib/generated/GameListing.ts';
 
 	// Every game the signed-in user has a seat in, newest activity first.
 	let games: GameListing[] | null = $state(null);

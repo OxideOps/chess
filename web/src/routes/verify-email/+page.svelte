@@ -1,8 +1,8 @@
 <script lang="ts">
 	import { page } from '$app/state';
 	import { resolve } from '$app/paths';
-	import { verifyEmail } from '$lib/auth/email';
-	import type { EmailVerified } from '$lib/generated/EmailVerified';
+	import { verifyEmail } from '#lib/auth/email.ts';
+	import type { EmailVerified } from '#lib/generated/EmailVerified.ts';
 
 	// Where a verification link lands (`?token=`). Opening it is the
 	// confirmation: the page spends the token as soon as it loads. (Mail

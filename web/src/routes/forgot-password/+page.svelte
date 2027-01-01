@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
-	import { forgotPassword, mailEnabled } from '$lib/auth/email';
+	import { forgotPassword, mailEnabled } from '#lib/auth/email.ts';
 
 	// Ask for a reset link. The server answers the same whether or not the
 	// address has an account, so this page does too.

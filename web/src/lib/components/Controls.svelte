@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { Game } from '$lib/chess/wasm';
-	import type { GameStore } from '$lib/chess/game.svelte';
-	import type { Side } from '$lib/generated/Side';
+	import { Game } from '#lib/chess/wasm.ts';
+	import type { GameStore } from '#lib/chess/game.svelte.ts';
+	import type { Side } from '#lib/generated/Side.ts';
 
 	// History navigation plus board-level actions.
 	let { game, orientation = $bindable() }: { game: GameStore; orientation: Side } = $props();

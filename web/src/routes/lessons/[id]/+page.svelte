@@ -2,17 +2,17 @@
 	import { onDestroy, onMount } from 'svelte';
 	import { page } from '$app/state';
 	import { resolve } from '$app/paths';
-	import { session as account } from '$lib/auth/session.svelte';
-	import { withNext } from '$lib/auth/next';
-	import { Coach, mistakeKey } from '$lib/coach/coach.svelte';
-	import { Prober } from '$lib/coach/probe';
-	import Board from '$lib/components/Board.svelte';
-	import CoachAnswer, { type Arrow } from '$lib/components/CoachAnswer.svelte';
-	import CoachFollowUps from '$lib/components/CoachFollowUps.svelte';
-	import { drills } from '$lib/chess/wasm';
-	import { sideName } from '$lib/chess/status';
-	import { Opponent } from '$lib/engine/opponent.svelte';
-	import { DrillSession } from '$lib/lessons/drill.svelte';
+	import { session as account } from '#lib/auth/session.svelte.ts';
+	import { withNext } from '#lib/auth/next.ts';
+	import { Coach, mistakeKey } from '#lib/coach/coach.svelte.ts';
+	import { Prober } from '#lib/coach/probe.ts';
+	import Board from '#lib/components/Board.svelte';
+	import CoachAnswer, { type Arrow } from '#lib/components/CoachAnswer.svelte';
+	import CoachFollowUps from '#lib/components/CoachFollowUps.svelte';
+	import { drills } from '#lib/chess/wasm.ts';
+	import { sideName } from '#lib/chess/status.ts';
+	import { Opponent } from '#lib/engine/opponent.svelte.ts';
+	import { DrillSession } from '#lib/lessons/drill.svelte.ts';
 
 	const all = drills();
 	const index = all.findIndex((d) => d.id === page.params.id);
