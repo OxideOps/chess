@@ -1,5 +1,5 @@
-import { initChess } from '$lib/chess/wasm';
-import { session } from '$lib/auth/session.svelte';
+import { initChess } from '#lib/chess/wasm.ts';
+import { session } from '#lib/auth/session.svelte.ts';
 
 // Single-page app: no server rendering (the chess-core WASM only runs in the
 // browser), but every route is prerendered as an HTML shell so a static host

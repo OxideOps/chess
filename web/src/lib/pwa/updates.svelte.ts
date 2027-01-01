@@ -7,9 +7,7 @@
 // old and new code. Here we notice the waiting worker, offer a reload, and on
 // the user's say-so tell it to take over, then reload once it has.
 
-export interface SkipWaiting {
-	type: 'skip-waiting';
-}
+import type { SkipWaiting } from './offline';
 
 /** The parts of the service worker API this uses; injectable for tests. */
 export interface WorkerLike {

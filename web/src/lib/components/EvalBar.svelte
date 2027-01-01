@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { barFraction, formatScore } from '$lib/chess/wasm';
-	import type { EngineScore } from '$lib/generated/EngineScore';
-	import type { Side } from '$lib/generated/Side';
+	import { barFraction, formatScore } from '#lib/chess/wasm.ts';
+	import type { EngineScore } from '#lib/generated/EngineScore.ts';
+	import type { Side } from '#lib/generated/Side.ts';
 
 	// A vertical bar showing who is better. `score` is from White's point of
 	// view; `null` shows an even bar with no label.

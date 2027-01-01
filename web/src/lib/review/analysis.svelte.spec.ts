@@ -1,7 +1,7 @@
 import { beforeAll, describe, expect, it } from 'vitest';
-import { initChess, reviewGame } from '$lib/chess/wasm';
-import type { OpponentLike, Search } from '$lib/engine/opponent.svelte';
-import type { PositionEval } from '$lib/generated/PositionEval';
+import { initChess, reviewGame } from '#lib/chess/wasm.ts';
+import type { OpponentLike, Search } from '#lib/engine/opponent.svelte.ts';
+import type { PositionEval } from '#lib/generated/PositionEval.ts';
 import { GameAnalysis, positionsOf, type EvalCache } from './analysis.svelte';
 
 beforeAll(() => initChess());

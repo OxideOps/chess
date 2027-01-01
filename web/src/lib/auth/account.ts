@@ -2,10 +2,10 @@
 // provider identities, the password, and which providers could still be
 // connected. Connecting is the ordinary provider flow started while signed in
 // (`startUrl(provider, '/account')`); the server links instead of creating.
-import type { Account } from '$lib/generated/Account';
-import type { LinkedIdentity } from '$lib/generated/LinkedIdentity';
-import type { PasswordChange } from '$lib/generated/PasswordChange';
-import type { ProviderInfo } from '$lib/generated/ProviderInfo';
+import type { Account } from '#lib/generated/Account.ts';
+import type { LinkedIdentity } from '#lib/generated/LinkedIdentity.ts';
+import type { PasswordChange } from '#lib/generated/PasswordChange.ts';
+import type { ProviderInfo } from '#lib/generated/ProviderInfo.ts';
 import { refusal } from './refusal';
 
 type FetchLike = (input: string, init?: RequestInit) => Promise<Response>;

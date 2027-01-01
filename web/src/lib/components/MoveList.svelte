@@ -1,6 +1,6 @@
 <script lang="ts">
-	import type { GameStore } from '$lib/chess/game.svelte';
-	import { layout, type TreeMove } from '$lib/chess/movelist';
+	import type { GameStore } from '#lib/chess/game.svelte.ts';
+	import { layout, type TreeMove } from '#lib/chess/movelist.ts';
 
 	// The main line as numbered pairs, with any variations written inline
 	// under the move they branch from. Clicking a move shows the position

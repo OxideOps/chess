@@ -3,8 +3,8 @@ import { tick } from 'svelte';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { render } from 'vitest-browser-svelte';
 import Board from './Board.svelte';
-import { GameStore } from '$lib/chess/game.svelte';
-import { initChess } from '$lib/chess/wasm';
+import { GameStore } from '#lib/chess/game.svelte.ts';
+import { initChess } from '#lib/chess/wasm.ts';
 
 beforeAll(() => initChess());
 

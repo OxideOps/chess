@@ -4,14 +4,14 @@
 // question for the page's lifetime, so going back and forth costs nothing.
 import { SvelteMap } from 'svelte/reactivity';
 import type { Probe } from './probe';
-import type { CoachLine } from '$lib/generated/CoachLine';
-import type { EngineLine } from '$lib/generated/EngineLine';
-import type { ExplainRequest } from '$lib/generated/ExplainRequest';
-import type { Explanation } from '$lib/generated/Explanation';
-import type { FollowUpReply } from '$lib/generated/FollowUpReply';
-import type { FollowUpRequest } from '$lib/generated/FollowUpRequest';
-import type { MistakeRequest } from '$lib/generated/MistakeRequest';
-import type { Mistake } from '$lib/lessons/drill.svelte';
+import type { CoachLine } from '#lib/generated/CoachLine.ts';
+import type { EngineLine } from '#lib/generated/EngineLine.ts';
+import type { ExplainRequest } from '#lib/generated/ExplainRequest.ts';
+import type { Explanation } from '#lib/generated/Explanation.ts';
+import type { FollowUpReply } from '#lib/generated/FollowUpReply.ts';
+import type { FollowUpRequest } from '#lib/generated/FollowUpRequest.ts';
+import type { MistakeRequest } from '#lib/generated/MistakeRequest.ts';
+import type { Mistake } from '#lib/lessons/drill.svelte.ts';
 
 type FetchLike = (input: string, init?: RequestInit) => Promise<Response>;
 

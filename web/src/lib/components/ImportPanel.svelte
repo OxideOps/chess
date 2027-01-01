@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { Game } from '$lib/chess/wasm';
-	import type { GameStore } from '$lib/chess/game.svelte';
+	import { Game } from '#lib/chess/wasm.ts';
+	import type { GameStore } from '#lib/chess/game.svelte.ts';
 
 	// Load a position from FEN or a game from PGN, and copy the current game out.
 	let { game }: { game: GameStore } = $props();

@@ -1,9 +1,9 @@
 <script lang="ts">
 	import type { Snippet } from 'svelte';
-	import Board from '$lib/components/Board.svelte';
-	import { sideName } from '$lib/chess/status';
-	import { formatDiff, formatRating } from '$lib/online/ratings';
-	import type { PuzzleSession } from '$lib/puzzles/session.svelte';
+	import Board from '#lib/components/Board.svelte';
+	import { sideName } from '#lib/chess/status.ts';
+	import { formatDiff, formatRating } from '#lib/online/ratings.ts';
+	import type { PuzzleSession } from '#lib/puzzles/session.svelte.ts';
 
 	// The board and sidebar every puzzle page shares: the status line, the
 	// rating and streak, and the actions. Pages add their own bits around it.

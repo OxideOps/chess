@@ -3,8 +3,8 @@ import { Sounds } from './sounds.svelte';
 import { WebAudioVoice } from './voice';
 import type { Cue } from './cue';
 import type { Voice } from './voice';
-import { GameStore } from '$lib/chess/game.svelte';
-import { initChess } from '$lib/chess/wasm';
+import { GameStore } from '#lib/chess/game.svelte.ts';
+import { initChess } from '#lib/chess/wasm.ts';
 
 beforeAll(() => initChess());
 

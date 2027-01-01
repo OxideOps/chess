@@ -1,11 +1,11 @@
 <script lang="ts">
-	import { sideName } from '$lib/chess/status';
-	import { sounds } from '$lib/sound/sounds.svelte';
-	import { formatClock } from '$lib/online/clock';
-	import { formatDiff, formatRating } from '$lib/online/ratings';
+	import { sideName } from '#lib/chess/status.ts';
+	import { sounds } from '#lib/sound/sounds.svelte.ts';
+	import { formatClock } from '#lib/online/clock.ts';
+	import { formatDiff, formatRating } from '#lib/online/ratings.ts';
 	import type { ResolvedPathname } from '$app/types';
-	import type { PlayerRating } from '$lib/generated/PlayerRating';
-	import type { Side } from '$lib/generated/Side';
+	import type { PlayerRating } from '#lib/generated/PlayerRating.ts';
+	import type { Side } from '#lib/generated/Side.ts';
 
 	// One side's remaining time and who is playing it. `active` while that
 	// side's clock is running.

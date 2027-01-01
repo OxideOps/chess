@@ -2,7 +2,7 @@
 // camelCase keys (`backRankMate`, `mateIn2`); these are the names Lichess
 // shows for them. A key missing here still reads sensibly (`someNewTheme`
 // becomes "Some new theme").
-import type { PuzzleTheme } from '$lib/generated/PuzzleTheme';
+import type { PuzzleTheme } from '#lib/generated/PuzzleTheme.ts';
 
 const NAMES: Record<string, string> = {
 	advancedPawn: 'Advanced pawn',

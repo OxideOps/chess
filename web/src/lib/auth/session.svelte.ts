@@ -1,7 +1,7 @@
 // Who the browser is signed in as. Loaded once in the root layout from
 // `GET /api/me` and kept in sync by the auth calls below, so the nav and the
 // pages read `session.user` and never poll.
-import type { User } from '$lib/generated/User';
+import type { User } from '#lib/generated/User.ts';
 import { refusal } from './refusal';
 
 export { AuthError } from './refusal';

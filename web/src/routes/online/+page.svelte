@@ -2,13 +2,13 @@
 	import { onDestroy } from 'svelte';
 	import { goto } from '$app/navigation';
 	import { resolve } from '$app/paths';
-	import { TIME_CONTROLS, timeControlLabel } from '$lib/online/clock';
-	import { Lobby } from '$lib/online/lobby.svelte';
-	import { notifier } from '$lib/notify/notifier.svelte';
-	import { CATEGORY_NAMES, formatRating } from '$lib/online/ratings';
-	import { session } from '$lib/auth/session.svelte';
-	import { withNext } from '$lib/auth/next';
-	import type { SeekInfo } from '$lib/generated/SeekInfo';
+	import { TIME_CONTROLS, timeControlLabel } from '#lib/online/clock.ts';
+	import { Lobby } from '#lib/online/lobby.svelte.ts';
+	import { notifier } from '#lib/notify/notifier.svelte.ts';
+	import { CATEGORY_NAMES, formatRating } from '#lib/online/ratings.ts';
+	import { session } from '#lib/auth/session.svelte.ts';
+	import { withNext } from '#lib/auth/next.ts';
+	import type { SeekInfo } from '#lib/generated/SeekInfo.ts';
 
 	// Two ways to get a game: take someone's seek (or post your own and wait),
 	// or make a private game and send the link to a friend.

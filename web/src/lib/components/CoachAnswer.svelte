@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { Explanation } from '$lib/generated/Explanation';
+	import type { Explanation } from '#lib/generated/Explanation.ts';
 
 	// A coach answer, with the moves it names from the engine's lines marked
 	// (the server marks them: `AnswerPart`). Hovering, focusing or tapping a

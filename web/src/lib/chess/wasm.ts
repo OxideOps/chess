@@ -3,18 +3,18 @@
 //
 // wasm-bindgen types JSON-shaped returns as `any`; the wrappers below give
 // them the ts-rs generated types so nothing else needs a cast.
-import init, * as raw from '$lib/wasm/chess_core';
-import type { Drill } from '$lib/generated/Drill';
-import type { DrillStatus } from '$lib/generated/DrillStatus';
-import type { EngineMessage } from '$lib/generated/EngineMessage';
-import type { EngineScore } from '$lib/generated/EngineScore';
-import type { PositionEval } from '$lib/generated/PositionEval';
-import type { PuzzleVerdict } from '$lib/generated/PuzzleVerdict';
-import type { Review } from '$lib/generated/Review';
-import type { Side } from '$lib/generated/Side';
+import init, * as raw from '#lib/wasm/chess_core.js';
+import type { Drill } from '#lib/generated/Drill.ts';
+import type { DrillStatus } from '#lib/generated/DrillStatus.ts';
+import type { EngineMessage } from '#lib/generated/EngineMessage.ts';
+import type { EngineScore } from '#lib/generated/EngineScore.ts';
+import type { PositionEval } from '#lib/generated/PositionEval.ts';
+import type { PuzzleVerdict } from '#lib/generated/PuzzleVerdict.ts';
+import type { Review } from '#lib/generated/Review.ts';
+import type { Side } from '#lib/generated/Side.ts';
 
-export { Game } from '$lib/wasm/chess_core';
-export type { PlayResult } from '$lib/wasm/chess_core';
+export { Game } from '#lib/wasm/chess_core.js';
+export type { PlayResult } from '#lib/wasm/chess_core.js';
 
 let ready: Promise<void> | undefined;
 

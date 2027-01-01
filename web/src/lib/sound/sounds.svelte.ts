@@ -1,4 +1,4 @@
-import type { GameStore } from '$lib/chess/game.svelte';
+import type { GameStore } from '#lib/chess/game.svelte.ts';
 import { cueFor, type Cue } from './cue';
 import { WebAudioVoice, type Voice } from './voice';
 

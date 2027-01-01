@@ -1,5 +1,5 @@
 import { Game, type PlayResult } from './wasm';
-import type { GameView } from '$lib/generated/GameView';
+import type { GameView } from '#lib/generated/GameView.ts';
 
 export type Promotion = 'queen' | 'rook' | 'bishop' | 'knight';
 

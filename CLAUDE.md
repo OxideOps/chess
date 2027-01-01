@@ -42,7 +42,7 @@ Successor to the archived `OxideOps/chess-v1`.
   behind `src/lib/engine/analysis.svelte.ts`; the multi-threaded build when the page is
   cross-origin isolated, the single-threaded one otherwise (and as a fallback if the threaded
   one fails to start). Phones get the same site: `.board-page` in `app.css` sizes the board
-  to the viewport, `--tap` sizes touch targets. `src/service-worker.ts` makes it an offline
+  to the viewport, `--tap` sizes touch targets. `src/service-worker/` makes it an offline
   PWA (manifest and icons in `web/static`); it never touches `/api`. Moves make a sound
   (`src/lib/sound/`): synthesised with Web Audio rather than played from files, so there is
   nothing to license or download — `voice.ts` builds every cue from a wooden knock and a

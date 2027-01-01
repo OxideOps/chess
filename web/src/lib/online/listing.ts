@@ -1,9 +1,9 @@
 // Presentation helpers for `GET /api/me/games` rows: pure, so the games page
 // stays markup and these get unit tests.
-import { sideName } from '$lib/chess/status';
-import type { GameListing } from '$lib/generated/GameListing';
-import type { GameResult } from '$lib/generated/GameResult';
-import type { PlayerInfo } from '$lib/generated/PlayerInfo';
+import { sideName } from '#lib/chess/status.ts';
+import type { GameListing } from '#lib/generated/GameListing.ts';
+import type { GameResult } from '#lib/generated/GameResult.ts';
+import type { PlayerInfo } from '#lib/generated/PlayerInfo.ts';
 
 /** What to call whoever sits in a seat, or the fact that nobody does. */
 export function seatName(seat: PlayerInfo | null): string {

@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { page } from '$app/state';
-	import { CATEGORY_NAMES, formatRating } from '$lib/online/ratings';
-	import type { PlayerProfile } from '$lib/generated/PlayerProfile';
+	import { CATEGORY_NAMES, formatRating } from '#lib/online/ratings.ts';
+	import type { PlayerProfile } from '#lib/generated/PlayerProfile.ts';
 
 	// A player's ratings per category.
 	const username = $derived(page.params.username ?? '');

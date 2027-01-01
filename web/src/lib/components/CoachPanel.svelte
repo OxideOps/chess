@@ -2,14 +2,14 @@
 	import { onDestroy, onMount } from 'svelte';
 	import { page } from '$app/state';
 	import { resolve } from '$app/paths';
-	import { session } from '$lib/auth/session.svelte';
-	import { withNext } from '$lib/auth/next';
-	import { Coach, MIN_DEPTH } from '$lib/coach/coach.svelte';
-	import { Prober } from '$lib/coach/probe';
-	import CoachAnswer, { type Arrow } from '$lib/components/CoachAnswer.svelte';
-	import CoachFollowUps from '$lib/components/CoachFollowUps.svelte';
-	import type { GameStore } from '$lib/chess/game.svelte';
-	import type { Analyser } from '$lib/engine/analysis.svelte';
+	import { session } from '#lib/auth/session.svelte.ts';
+	import { withNext } from '#lib/auth/next.ts';
+	import { Coach, MIN_DEPTH } from '#lib/coach/coach.svelte.ts';
+	import { Prober } from '#lib/coach/probe.ts';
+	import CoachAnswer, { type Arrow } from '#lib/components/CoachAnswer.svelte';
+	import CoachFollowUps from '#lib/components/CoachFollowUps.svelte';
+	import type { GameStore } from '#lib/chess/game.svelte.ts';
+	import type { Analyser } from '#lib/engine/analysis.svelte.ts';
 
 	// "Explain this position": the coach talks through the engine's lines.
 	// Moves in the answer preview as an arrow (`onpreview`) and, clicked, play

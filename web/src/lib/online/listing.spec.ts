@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { matchup, opponentName, outcome, relativeTime, reviewable, seatName } from './listing';
-import type { GameListing } from '$lib/generated/GameListing';
+import type { GameListing } from '#lib/generated/GameListing.ts';
 
 const base: GameListing = {
 	id: 'g',

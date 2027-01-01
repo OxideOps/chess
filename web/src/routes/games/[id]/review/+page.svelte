@@ -2,15 +2,15 @@
 	import { onDestroy, onMount } from 'svelte';
 	import { page } from '$app/state';
 	import { resolve } from '$app/paths';
-	import Board from '$lib/components/Board.svelte';
-	import { GameStore } from '$lib/chess/game.svelte';
-	import { gameEndText, sideName } from '$lib/chess/status';
-	import { formatScore, reviewGame } from '$lib/chess/wasm';
-	import type { GameSnapshot } from '$lib/generated/GameSnapshot';
-	import type { Side } from '$lib/generated/Side';
-	import { seatName } from '$lib/online/listing';
-	import { GameAnalysis, positionsOf } from '$lib/review/analysis.svelte';
-	import { parseSide, withQuery } from '$lib/review/links';
+	import Board from '#lib/components/Board.svelte';
+	import { GameStore } from '#lib/chess/game.svelte.ts';
+	import { gameEndText, sideName } from '#lib/chess/status.ts';
+	import { formatScore, reviewGame } from '#lib/chess/wasm.ts';
+	import type { GameSnapshot } from '#lib/generated/GameSnapshot.ts';
+	import type { Side } from '#lib/generated/Side.ts';
+	import { seatName } from '#lib/online/listing.ts';
+	import { GameAnalysis, positionsOf } from '#lib/review/analysis.svelte.ts';
+	import { parseSide, withQuery } from '#lib/review/links.ts';
 
 	// A finished game's biggest swings, with what Stockfish would have played
 	// instead. The engine goes through the game here, in the browser, one

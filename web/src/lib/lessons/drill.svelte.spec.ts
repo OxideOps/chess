@@ -1,6 +1,6 @@
 import { beforeAll, beforeEach, describe, expect, it } from 'vitest';
-import { drills, initChess } from '$lib/chess/wasm';
-import type { OpponentLike, Search } from '$lib/engine/opponent.svelte';
+import { drills, initChess } from '#lib/chess/wasm.ts';
+import type { OpponentLike, Search } from '#lib/engine/opponent.svelte.ts';
 import { DrillSession } from './drill.svelte';
 import { completed } from './progress';
 

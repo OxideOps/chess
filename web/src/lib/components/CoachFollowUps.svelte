@@ -1,7 +1,7 @@
 <script lang="ts">
-	import type { Coach } from '$lib/coach/coach.svelte';
-	import type { Probe } from '$lib/coach/probe';
-	import CoachAnswer, { type Arrow } from '$lib/components/CoachAnswer.svelte';
+	import type { Coach } from '#lib/coach/coach.svelte.ts';
+	import type { Probe } from '#lib/coach/probe.ts';
+	import CoachAnswer, { type Arrow } from '#lib/components/CoachAnswer.svelte';
 
 	// Follow-up questions under a coach answer: the thread so far, and a box
 	// to ask the next one. A question naming a move the engine didn't cover

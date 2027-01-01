@@ -1,5 +1,5 @@
 // Board geometry: nothing here knows the rules, only where squares are.
-import type { Side } from '$lib/generated/Side';
+import type { Side } from '#lib/generated/Side.ts';
 
 export const FILES = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h'] as const;
 export const RANKS = ['1', '2', '3', '4', '5', '6', '7', '8'] as const;

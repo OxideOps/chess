@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { Prober } from './probe';
-import type { OpponentLike, Search } from '$lib/engine/opponent.svelte';
+import type { OpponentLike, Search } from '#lib/engine/opponent.svelte.ts';
 
 function engine(result: Search | null) {
 	const asked: [string, string[]][] = [];

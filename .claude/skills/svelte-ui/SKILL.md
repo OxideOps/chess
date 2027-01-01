@@ -1,6 +1,6 @@
 ---
 name: svelte-ui
-description: How to write or change UI in web/ (SvelteKit 2, Svelte 5 runes, TypeScript, the chess-core WASM boundary) — conventions, where things live, and the gotchas already hit in this repo. Use before adding or editing any component, route, store, style, or test in web/.
+description: How to write or change UI in web/ (SvelteKit 3, Svelte 5 runes, TypeScript, the chess-core WASM boundary) — conventions, where things live, and the gotchas already hit in this repo. Use before adding or editing any component, route, store, style, or test in web/.
 ---
 
 # Svelte UI in this repo
@@ -138,12 +138,10 @@ description: How to write or change UI in web/ (SvelteKit 2, Svelte 5 runes, Typ
 
 ## Gotchas that already cost a cycle
 
-- Vitest 5.0.0 corrupts SvelteKit's `define` values in browser tests (`resolve('/')` becomes
-  `""#/`). `vite.config.ts` has a small `vitest500BrowserDefines` plugin on the client test
-  project that applies the upstream fix; delete it once Vitest is past 5.0.0 and the Nav
-  component tests still pass.
-
-- The service worker (`src/service-worker.ts`) serves the prerendered pages and built assets
+- Imports from `src/lib` are `#lib/<file>` with the real extension (`#lib/auth/next.ts`), through
+  `imports` in `package.json`; SvelteKit 3 has no `$lib`. Static files go through
+  `asset('pieces/…')`, no leading slash.
+- The service worker (`src/service-worker/`, with its own tsconfig) serves the prerendered pages and built assets
   from its cache. After a rebuild, an open tab keeps the old version (no automatic
   `skipWaiting`, so an old page never loads a half-new app) and shows the `UpdateBanner`;
   its Reload asks the waiting worker to take over (`src/lib/pwa/updates.svelte.ts`). In

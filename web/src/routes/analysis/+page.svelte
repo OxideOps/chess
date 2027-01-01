@@ -1,20 +1,20 @@
 <script lang="ts">
 	import { onDestroy } from 'svelte';
 	import { page } from '$app/state';
-	import Board from '$lib/components/Board.svelte';
-	import CoachPanel from '$lib/components/CoachPanel.svelte';
-	import type { Arrow } from '$lib/components/CoachAnswer.svelte';
-	import Controls from '$lib/components/Controls.svelte';
-	import EnginePanel from '$lib/components/EnginePanel.svelte';
-	import EvalBar from '$lib/components/EvalBar.svelte';
-	import ImportPanel from '$lib/components/ImportPanel.svelte';
-	import MoveList from '$lib/components/MoveList.svelte';
-	import { GameStore } from '$lib/chess/game.svelte';
-	import { statusText } from '$lib/chess/status';
-	import { scoreForWhite } from '$lib/chess/wasm';
-	import { Analyser } from '$lib/engine/analysis.svelte';
-	import type { Side } from '$lib/generated/Side';
-	import { parsePly, parseSide } from '$lib/review/links';
+	import Board from '#lib/components/Board.svelte';
+	import CoachPanel from '#lib/components/CoachPanel.svelte';
+	import type { Arrow } from '#lib/components/CoachAnswer.svelte';
+	import Controls from '#lib/components/Controls.svelte';
+	import EnginePanel from '#lib/components/EnginePanel.svelte';
+	import EvalBar from '#lib/components/EvalBar.svelte';
+	import ImportPanel from '#lib/components/ImportPanel.svelte';
+	import MoveList from '#lib/components/MoveList.svelte';
+	import { GameStore } from '#lib/chess/game.svelte.ts';
+	import { statusText } from '#lib/chess/status.ts';
+	import { scoreForWhite } from '#lib/chess/wasm.ts';
+	import { Analyser } from '#lib/engine/analysis.svelte.ts';
+	import type { Side } from '#lib/generated/Side.ts';
+	import { parsePly, parseSide } from '#lib/review/links.ts';
 
 	// Free analysis: set up any position, step through a game, and let the
 	// engine comment. Moves can be made from anywhere in the history.

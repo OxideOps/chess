@@ -1,6 +1,6 @@
-import { parseEngineMessage } from '$lib/chess/wasm';
-import type { EngineLine } from '$lib/generated/EngineLine';
-import type { Side } from '$lib/generated/Side';
+import { parseEngineMessage } from '#lib/chess/wasm.ts';
+import type { EngineLine } from '#lib/generated/EngineLine.ts';
+import type { Side } from '#lib/generated/Side.ts';
 import { Engine, type EngineEvent, type EngineLike } from './worker';
 
 /**

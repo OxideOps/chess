@@ -2,13 +2,13 @@
 // The address only counts once the link mailed to it is followed
 // (`/verify-email`); a reset link (`/reset-password`) only goes to such an
 // address. None of it exists when the server can't send mail.
-import type { Account } from '$lib/generated/Account';
-import type { EmailAddress } from '$lib/generated/EmailAddress';
-import type { EmailChange } from '$lib/generated/EmailChange';
-import type { EmailLink } from '$lib/generated/EmailLink';
-import type { EmailVerified } from '$lib/generated/EmailVerified';
-import type { MailStatus } from '$lib/generated/MailStatus';
-import type { PasswordReset } from '$lib/generated/PasswordReset';
+import type { Account } from '#lib/generated/Account.ts';
+import type { EmailAddress } from '#lib/generated/EmailAddress.ts';
+import type { EmailChange } from '#lib/generated/EmailChange.ts';
+import type { EmailLink } from '#lib/generated/EmailLink.ts';
+import type { EmailVerified } from '#lib/generated/EmailVerified.ts';
+import type { MailStatus } from '#lib/generated/MailStatus.ts';
+import type { PasswordReset } from '#lib/generated/PasswordReset.ts';
 import { refusal } from './refusal';
 
 type FetchLike = (input: string, init?: RequestInit) => Promise<Response>;

@@ -1,15 +1,15 @@
-import { Game } from '$lib/chess/wasm';
-import { GameStore, type Promotion } from '$lib/chess/game.svelte';
-import type { PlayResult } from '$lib/chess/wasm';
-import type { Away } from '$lib/generated/Away';
-import type { Category } from '$lib/generated/Category';
-import type { RatingDiffs } from '$lib/generated/RatingDiffs';
-import type { ClientMessage } from '$lib/generated/ClientMessage';
-import type { Clocks } from '$lib/generated/Clocks';
-import type { GameEnd } from '$lib/generated/GameEnd';
-import type { Players } from '$lib/generated/Players';
-import type { ServerMessage } from '$lib/generated/ServerMessage';
-import type { Side } from '$lib/generated/Side';
+import { Game } from '#lib/chess/wasm.ts';
+import { GameStore, type Promotion } from '#lib/chess/game.svelte.ts';
+import type { PlayResult } from '#lib/chess/wasm.ts';
+import type { Away } from '#lib/generated/Away.ts';
+import type { Category } from '#lib/generated/Category.ts';
+import type { RatingDiffs } from '#lib/generated/RatingDiffs.ts';
+import type { ClientMessage } from '#lib/generated/ClientMessage.ts';
+import type { Clocks } from '#lib/generated/Clocks.ts';
+import type { GameEnd } from '#lib/generated/GameEnd.ts';
+import type { Players } from '#lib/generated/Players.ts';
+import type { ServerMessage } from '#lib/generated/ServerMessage.ts';
+import type { Side } from '#lib/generated/Side.ts';
 
 export type ConnectionState = 'connecting' | 'open' | 'reconnecting' | 'closed' | 'failed';
 

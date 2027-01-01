@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { pieceImage } from './pieces';
-	import type { Promotion } from '$lib/chess/game.svelte';
-	import type { Side } from '$lib/generated/Side';
+	import type { Promotion } from '#lib/chess/game.svelte.ts';
+	import type { Side } from '#lib/generated/Side.ts';
 
 	// Overlay asking which piece a pawn should become. Calls `onpick(null)` when dismissed.
 	let { color, onpick }: { color: Side; onpick: (role: Promotion | null) => void } = $props();

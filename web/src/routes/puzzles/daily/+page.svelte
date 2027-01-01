@@ -3,10 +3,10 @@
 	import { resolve } from '$app/paths';
 	import { page } from '$app/state';
 	import { goto } from '$app/navigation';
-	import PuzzleView from '$lib/components/PuzzleView.svelte';
-	import { session } from '$lib/auth/session.svelte';
-	import { formatDay, isDay } from '$lib/puzzles/daily';
-	import { PuzzleSession } from '$lib/puzzles/session.svelte';
+	import PuzzleView from '#lib/components/PuzzleView.svelte';
+	import { session } from '#lib/auth/session.svelte.ts';
+	import { formatDay, isDay } from '#lib/puzzles/daily.ts';
+	import { PuzzleSession } from '#lib/puzzles/session.svelte.ts';
 
 	// The daily puzzle: the same one for everyone, whatever their rating.
 	// `?date=YYYY-MM-DD` shows an earlier day's. It rates like any other

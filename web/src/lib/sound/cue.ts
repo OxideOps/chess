@@ -13,7 +13,7 @@ export type Cue =
 	| 'promote'
 	| 'end'
 	| 'low-time'
-	/** Not a move: a game of yours is ready to play (see `$lib/notify`). */
+	/** Not a move: a game of yours is ready to play (see `#lib/notify`). */
 	| 'ready';
 
 /**

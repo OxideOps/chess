@@ -1,7 +1,7 @@
 import { beforeAll, describe, expect, it } from 'vitest';
-import { initChess } from '$lib/chess/wasm';
+import { initChess } from '#lib/chess/wasm.ts';
 import { AWAY_NOTICE_DELAY_MS, OnlineGame, type SocketLike } from './client.svelte';
-import type { ServerMessage } from '$lib/generated/ServerMessage';
+import type { ServerMessage } from '#lib/generated/ServerMessage.ts';
 
 const START = 'rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1';
 

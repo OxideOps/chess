@@ -1,5 +1,5 @@
 // The OAuth providers this server is configured with (`GET /api/auth/providers`).
-import type { ProviderInfo } from '$lib/generated/ProviderInfo';
+import type { ProviderInfo } from '#lib/generated/ProviderInfo.ts';
 
 export async function listProviders(fetchImpl: typeof fetch = fetch): Promise<ProviderInfo[]> {
 	try {

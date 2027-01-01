@@ -1,5 +1,5 @@
 import { beforeEach, describe, expect, it } from 'vitest';
-import type { User } from '$lib/generated/User';
+import type { User } from '#lib/generated/User.ts';
 import { LessonProgress } from './progress.svelte';
 import { completed, markCompleted } from './progress';
 

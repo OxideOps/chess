@@ -1,7 +1,7 @@
 <script lang="ts">
-	import type { GameStore } from '$lib/chess/game.svelte';
-	import { formatScore, pvMovetext, scoreForWhite } from '$lib/chess/wasm';
-	import type { Analyser } from '$lib/engine/analysis.svelte';
+	import type { GameStore } from '#lib/chess/game.svelte.ts';
+	import { formatScore, pvMovetext, scoreForWhite } from '#lib/chess/wasm.ts';
+	import type { Analyser } from '#lib/engine/analysis.svelte.ts';
 
 	// Engine on/off switch, progress, and its best lines. Clicking a line
 	// plays its first move on the board.

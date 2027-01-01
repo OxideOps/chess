@@ -1,9 +1,9 @@
 import { describe, expect, it } from 'vitest';
 import { Lobby } from './lobby.svelte';
 import type { SocketLike } from './client.svelte';
-import type { LobbyServerMessage } from '$lib/generated/LobbyServerMessage';
-import type { SeekInfo } from '$lib/generated/SeekInfo';
-import type { Side } from '$lib/generated/Side';
+import type { LobbyServerMessage } from '#lib/generated/LobbyServerMessage.ts';
+import type { SeekInfo } from '#lib/generated/SeekInfo.ts';
+import type { Side } from '#lib/generated/Side.ts';
 
 class FakeSocket implements SocketLike {
 	sent: string[] = [];
